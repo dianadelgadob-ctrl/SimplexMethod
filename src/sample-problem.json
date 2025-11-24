@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "timestamp": "2025-11-13T12:00:00.000Z",
+  "problem": {
+    "objectiveCoefficients": [3, 5],
+    "constraints": [
+      {
+        "coefficients": [1, 0],
+        "operator": "<=",
+        "rhs": 4
+      },
+      {
+        "coefficients": [0, 2],
+        "operator": "<=",
+        "rhs": 12
+      },
+      {
+        "coefficients": [3, 2],
+        "operator": "<=",
+        "rhs": 18
+      }
+    ],
+    "isMaximization": true,
+    "numVariables": 2,
+    "name": "Sample Problem - Basic Maximization",
+    "description": "This is an example of a saved problem file. You can load this file using the 'Load from JSON File' button."
+  }
+}
